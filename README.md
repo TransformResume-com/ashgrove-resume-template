@@ -10,6 +10,14 @@
 
 A one-page US Letter resume for software engineering and computer science students applying for internships and new-grad jobs. The name sits on the left with the contact details on the right, over a fine line. Section labels are small spaced capitals in deep teal over a hairline. Education comes first, then experience, projects and a compact skills table. A serif name pairs with a clean sans-serif body, with no photo, and it reads well in applicant tracking systems.
 
+## Who this is for
+
+A one-page US Letter resume for software engineering and computer science students applying for internships and new-grad jobs.
+
+## Keywords
+
+Ashgrove resume template, Ashgrove resume, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
